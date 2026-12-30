@@ -1,5 +1,5 @@
 lbt-dragonfly==0.13.380
-fairyfly-therm==0.10.37
+fairyfly-therm==0.10.38
 ladybug-rhino==1.45.2
 lbt-recipes==0.29.2
 honeybee-standards==2.0.7
